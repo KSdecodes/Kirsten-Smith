@@ -3,7 +3,7 @@
 
 Holaaaa ( Busy testing a new language credits to Duolingo!)
 
-I'm Kirsten and I build and design projects whenever I encounter a dead-end in my life. Im not a fan of huge crowds so i try my best to find easier ways to get things done where less people are involved and when it comes to coding - less people are involved Hallelujah!
+I'm Kirsten, a second-year Software Development student and I build and design projects whenever I encounter a dead-end in my life. I'm not a fan of huge crowds so I try my best to find easier ways to get things done where less people are involved and when it comes to coding - less people are involved Hallelujah!
 
 Imaginary ideas pay tribute as well even though I don't use it often. Why? 
 Because they don't really fulfil daily tasks even though I wish they did. And for some reason my imaginary ideas involves more people - Online gaming!
